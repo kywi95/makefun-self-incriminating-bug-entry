@@ -16,6 +16,7 @@ ENTRY = (
 
 assert len(ENTRY) <= 180, len(ENTRY)
 assert ENTRY.count(".") == 1, ENTRY
+assert ENTRY == ENTRY.strip() and "\n" not in ENTRY
 
 
 def main() -> None:
@@ -28,3 +29,4 @@ if __name__ == "__main__":
     main()
 # Confession stays one sentence under the character cap.
 # The diary detail is the embarrassing reveal.
+# Revised: single-line guard added, entry text unchanged.
